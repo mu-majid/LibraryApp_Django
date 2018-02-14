@@ -7,6 +7,8 @@ For more information on this file, see
 https://docs.djangoproject.com/en/2.0/howto/deployment/wsgi/
 """
 
+import utils.transport
+import utils.session
 import os
 
 from django.core.wsgi import get_wsgi_application
